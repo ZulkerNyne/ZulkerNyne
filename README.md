@@ -1,153 +1,135 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00b4d8,100:0d1117&height=220&section=header&text=%20ZULKER%20NYNE&fontSize=42&fontColor=00b4d8&fontAlignY=35&desc=Software%20Lead%20%7C%20AUV%20UCalgary%20RoboSub&descSize=18&descColor=58a6ff&descAlignY=55&animation=fadeIn" width="100%" />
+```
+╔══════════════════════════════════════════════════════════════════╗
+║                                                                  ║
+║   ███████╗██╗   ██╗██╗     ██╗  ██╗███████╗██████╗               ║
+║   ╚══███╔╝██║   ██║██║     ██║ ██╔╝██╔════╝██╔══██╗              ║
+║     ███╔╝ ██║   ██║██║     █████╔╝ █████╗  ██████╔╝              ║
+║    ███╔╝  ██║   ██║██║     ██╔═██╗ ██╔══╝  ██╔══██╗              ║
+║   ███████╗╚██████╔╝███████╗██║  ██╗███████╗██║  ██║              ║
+║   ╚══════╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝              ║
+║                                                                  ║
+║                    N Y N E                                       ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+```
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=80&lines=%24+whoami;Software+Engineer+%7C+Robotics+%7C+AI" alt="Typing SVG" />
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&duration=2000&pause=500&color=0CFF00&center=true&vCenter=true&repeat=true&width=435&lines=%5Bsystem%5D+all+systems+operational...;%5Bstatus%5D+building+autonomous+machines...;%5Bstatus%5D+compiling+the+future..." alt="Status" />
 
 </div>
 
-<!-- WHO I AM -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> &nbsp; WHO I AM
-</h2>
-
-<p align="center">
-  I'm a software engineering student at the <b>University of Calgary</b>, currently serving as the <b>Software Lead</b> for the <b>AUV UCalgary RoboSub</b> team. I'm passionate about building intelligent autonomous systems — from underwater robotics to real-world AI applications. Always learning, always building.
-</p>
-
 ---
 
-<!-- WHAT I DO -->
-<h2 align="center">
-  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30"> &nbsp; WHAT I DO
-</h2>
+<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZulkerNyne&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=00ff41&langs_count=8" width="350"/>
 
-<p align="center">
-  I lead the software architecture for an autonomous underwater vehicle — computer vision, navigation, controls, and ROS2 integration. Beyond robotics, I build full-stack web apps and explore ML/AI to solve real problems.
-</p>
+### `> cat /etc/about_me`
+
+```python
+class SoftwareEngineer:
+
+    name     = "Zulker Nyne"
+    role     = "Software Lead @ AUV UCalgary"
+    school   = "University of Calgary"
+    focus    = ["Autonomous Systems", "Robotics",
+                "Computer Vision", "Full-Stack"]
+
+    def current_mission(self):
+        return "Building an autonomous underwater vehicle"
+
+    def philosophy(self):
+        return "Ship it. Break it. Fix it. Repeat."
+```
+
+<br clear="both"/>
 
 ---
-
-<!-- CONNECT -->
-<h2 align="center">
-  🔗 &nbsp; CONNECT WITH ME
-</h2>
 
 <div align="center">
-  <table border="0" cellspacing="0" cellpadding="8">
-    <tr>
-      <th>LinkedIn</th>
-      <th>Gmail</th>
-      <th>Website</th>
-      <th>GitHub</th>
-    </tr>
-    <tr>
-      <td align="center">
-        <a href="https://www.linkedin.com/in/md-zulker-nyne/" title="LinkedIn">
-          <img src="https://skillicons.dev/icons?i=linkedin" width="40px"/>
-        </a>
-      </td>
-      <td align="center">
-        <a href="mailto:mdzulkernyne@gmail.com" title="Gmail">
-          <img src="https://skillicons.dev/icons?i=gmail" width="40px"/>
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://zulkernyne.dev" title="Website">
-          <img src="https://cdn.jsdelivr.net/gh/yogeshwaran01/yogeshwaran01@latest/svgs/website.svg" width="40px"/>
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://github.com/ZulkerNyne" title="GitHub">
-          <img src="https://skillicons.dev/icons?i=github" width="40px"/>
-        </a>
-      </td>
-    </tr>
-  </table>
+
+### `> neofetch --tech-stack`
+
 </div>
-
----
-
-<!-- 3D CONTRIBUTION GRAPH -->
-<h2 align="center">
-  📊 &nbsp; CONTRIBUTIONS
-</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ZulkerNyne/ZulkerNyne/main/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D Contribution Graph"/>
-</p>
-
-<!-- GitHub Stats -->
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ZulkerNyne&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00b4d8&icon_color=00b4d8&text_color=c9d1d9" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZulkerNyne&theme=github-dark-blue&hide_border=true&background=0d1117&ring=00b4d8&fire=00b4d8&currStreakLabel=00b4d8" height="170"/>
-</div>
-
----
-
-<!-- SKILL SET -->
-<h2 align="center">
-  🛠️ &nbsp; SKILL SET
-</h2>
 
 <div align="center">
-  <table width="100%">
-    <!-- ROW 1: Languages & Core -->
-    <tr>
-      <td align="center" width="11%"><img src="https://skillicons.dev/icons?i=python" width="40px"/><br>Python</td>
-      <td align="center" width="11%"><img src="https://skillicons.dev/icons?i=cpp" width="40px"/><br>C++</td>
-      <td align="center" width="11%"><img src="https://skillicons.dev/icons?i=c" width="40px"/><br>C</td>
-      <td align="center" width="11%"><img src="https://skillicons.dev/icons?i=js" width="40px"/><br>JavaScript</td>
-      <td align="center" width="11%"><img src="https://skillicons.dev/icons?i=ts" width="40px"/><br>TypeScript</td>
-      <td align="center" width="11%"><img src="https://skillicons.dev/icons?i=html" width="40px"/><br>HTML</td>
-      <td align="center" width="11%"><img src="https://skillicons.dev/icons?i=css" width="40px"/><br>CSS</td>
-      <td align="center" width="11%"><img src="https://skillicons.dev/icons?i=bash" width="40px"/><br>Bash</td>
-    </tr>
-    <!-- ROW 2: Robotics & ML -->
-    <tr>
-      <td align="center"><img src="https://skillicons.dev/icons?i=ros" width="40px"/><br>ROS2</td>
-      <td align="center"><img src="https://skillicons.dev/icons?i=opencv" width="40px"/><br>OpenCV</td>
-      <td align="center"><img src="https://skillicons.dev/icons?i=tensorflow" width="40px"/><br>TensorFlow</td>
-      <td align="center"><img src="https://skillicons.dev/icons?i=pytorch" width="40px"/><br>PyTorch</td>
-      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40px"/><br>NumPy</td>
-      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40px"/><br>Pandas</td>
-      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="40px"/><br>Matplotlib</td>
-      <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="40px"/><br>Sklearn</td>
-    </tr>
-    <!-- ROW 3: Web & Frameworks -->
-    <tr>
-      <td align="center"><img src="https://skillicons.dev/icons?i=react" width="40px"/><br>React</td>
-      <td align="center"><img src="https://skillicons.dev/icons?i=nextjs" width="40px"/><br>Next.js</td>
-      <td align="center"><img src="https://skillicons.dev/icons?i=nodejs" width="40px"/><br>Node.js</td>
-      <td align="center"><img src="https://skillicons.dev/icons?i=express" width="40px"/><br>Express</td>
-      <td align="center"><img src="https://skillicons.dev/icons?i=fastapi" width="40px"/><br>FastAPI</td>
-      <td align="center"><img src="https://skillicons.dev/icons?i=flask" width="40px"/><br>Flask</td>
-      <td align="center"><img src="https://skillicons.dev/icons?i=tailwind" width="40px"/><br>Tailwind</td>
-      <td align="center"><img src="https://skillicons.dev/icons?i=firebase" width="40px"/><br>Firebase</td>
-    </tr>
-    <!-- ROW 4: Tools & DevOps -->
-    <tr>
-      <td align="center"><img src="https://skillicons.dev/icons?i=git" width="40px"/><br>Git</td>
-      <td align="center"><img src="https://skillicons.dev/icons?i=docker" width="40px"/><br>Docker</td>
-      <td align="center"><img src="https://skillicons.dev/icons?i=linux" width="40px"/><br>Linux</td>
-      <td align="center"><img src="https://skillicons.dev/icons?i=ubuntu" width="40px"/><br>Ubuntu</td>
-      <td align="center"><img src="https://skillicons.dev/icons?i=vscode" width="40px"/><br>VS Code</td>
-      <td align="center"><img src="https://skillicons.dev/icons?i=github" width="40px"/><br>GitHub</td>
-      <td align="center"><img src="https://skillicons.dev/icons?i=mongodb" width="40px"/><br>MongoDB</td>
-      <td align="center"><img src="https://skillicons.dev/icons?i=postgres" width="40px"/><br>Postgres</td>
-    </tr>
-  </table>
+
+| `DOMAIN` | `STACK` |
+|:---|:---|
+| **`languages`** | ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=00ff41) ![C++](https://img.shields.io/badge/C++-0d1117?style=flat-square&logo=cplusplus&logoColor=00ff41) ![C](https://img.shields.io/badge/C-0d1117?style=flat-square&logo=c&logoColor=00ff41) ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=00ff41) ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=00ff41) ![Bash](https://img.shields.io/badge/Bash-0d1117?style=flat-square&logo=gnubash&logoColor=00ff41) |
+| **`robotics`** | ![ROS2](https://img.shields.io/badge/ROS2-0d1117?style=flat-square&logo=ros&logoColor=00ff41) ![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=flat-square&logo=opencv&logoColor=00ff41) ![Gazebo](https://img.shields.io/badge/Gazebo-0d1117?style=flat-square&logo=ros&logoColor=00ff41) |
+| **`ml / ai`** | ![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=flat-square&logo=pytorch&logoColor=00ff41) ![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=flat-square&logo=tensorflow&logoColor=00ff41) ![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=flat-square&logo=numpy&logoColor=00ff41) ![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=flat-square&logo=pandas&logoColor=00ff41) ![Sklearn](https://img.shields.io/badge/Sklearn-0d1117?style=flat-square&logo=scikitlearn&logoColor=00ff41) |
+| **`web`** | ![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=00ff41) ![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=00ff41) ![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=00ff41) ![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=00ff41) ![Tailwind](https://img.shields.io/badge/Tailwind-0d1117?style=flat-square&logo=tailwindcss&logoColor=00ff41) |
+| **`infra`** | ![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=00ff41) ![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=00ff41) ![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=00ff41) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=00ff41) ![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=00ff41) ![Firebase](https://img.shields.io/badge/Firebase-0d1117?style=flat-square&logo=firebase&logoColor=00ff41) |
+
 </div>
 
 ---
 
-<!-- Snake Animation -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZulkerNyne/ZulkerNyne/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZulkerNyne/ZulkerNyne/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ZulkerNyne/ZulkerNyne/output/github-contribution-grid-snake.svg">
-  </picture>
-</p>
+<div align="center">
 
-<!-- Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00b4d8,100:0d1117&height=120&section=footer" width="100%" />
+### `> git log --oneline --graph`
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ZulkerNyne&bg_color=0d1117&color=00ff41&line=00ff41&point=ffffff&area_color=0d1117&area=true&hide_border=true&custom_title=contribution%20frequency" width="95%"/>
+
+</div>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ZulkerNyne&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=00ff41&ring_color=00ff41" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZulkerNyne&hide_border=true&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=00ff41&currStreakNum=00ff41&sideNums=00ff41&dates=006b22" height="165"/>
+</div>
+
+---
+
+<div align="center">
+
+### `> cat /var/log/3d-contributions.svg`
+
+<img src="https://raw.githubusercontent.com/ZulkerNyne/ZulkerNyne/main/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D Contribution Graph"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### `> ./render_snake.sh`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZulkerNyne/ZulkerNyne/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZulkerNyne/ZulkerNyne/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ZulkerNyne/ZulkerNyne/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+### `> ls -la /social/links/`
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff41)](https://www.linkedin.com/in/md-zulker-nyne/)
+[![Gmail](https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff41)](mailto:mdzulkernyne@gmail.com)
+[![Website](https://img.shields.io/badge/zulkernyne.dev-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00ff41)](https://zulkernyne.dev)
+[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00ff41)](https://github.com/ZulkerNyne)
+
+</div>
+
+---
+
+<div align="center">
+
+```
+[visitor@ZulkerNyne ~]$ echo $VISITORS
+```
+
+<img src="https://komarev.com/ghpvc/?username=ZulkerNyne&style=for-the-badge&color=00ff41&label=PROFILE+VIEWS&abbreviated=true" alt="Profile Views"/>
+
+```
+[visitor@ZulkerNyne ~]$ exit
+Connection to ZulkerNyne closed.
+```
+
+</div>
